@@ -1,0 +1,12 @@
+# 忽略所有二进制执行程序与个人 Cookie (Ignore binaries and personal cookies)
+**/bin/*.exe
+**/bin/cookies.txt
+*.txt
+!requirements.txt
+
+# 忽略所有下载的媒体成品与临时缓存 (Ignore downloaded media and temp files)
+**/downloads/*
+!**/downloads/.gitkeep
+*.mp4
+*.webm
+*.part

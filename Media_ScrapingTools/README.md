@@ -18,6 +18,7 @@
 ```text
 Media_ScrapingTools/
 ├── scripts/               # 核心自动化批处理脚本 (Core Windows Batch Scripts)
+│   ├── grab_hub.bat       # 【推荐入口】多模式交互调度中枢 (All-in-one Interactive Hub)
 │   ├── grab_1080p.bat     # 常规 1080P H.264 剪辑流畅版 (1080p MP4 optimized for NLE editing)
 │   ├── grab_4k.bat        # 4K 最高原画封装版 (4K best quality MP4 container)
 │   └── grab_auth.bat      # Cookie 鉴权限制内容版 (Auth-required media via cookies)
@@ -56,7 +57,7 @@ Media_ScrapingTools/
 
 考虑到个人主力工作环境计划于**明年秋季迁移至 macOS**，本工具包的后续迭代规划如下：
 
-- [ ] **Phase 1 - Windows 交互优化**：探索整合单一入口路由脚本（通过菜单选项切换 1080P / 4K / 鉴权模式），并支持自动识别国内/海外平台切换代理策略。
+- - [x] **Phase 1 - Windows 交互优化 (Completed in v1.1)**：已整合统一交互菜单入口 `grab_hub.bat`，支持 1080P / 4K / Cookie 鉴权模式无缝切换。
 - [ ] **Phase 2 - macOS 跨平台适配 (Shell Scripts)**：
   - 新增 `scripts_mac/` 目录，编写对应的 `.sh`（Zsh/Bash）自动化脚本替代 Windows 专属的 `.bat` 文件。
   - 利用 macOS 原生包管理器 **Homebrew**（`brew install yt-dlp ffmpeg deno python`）替代手动放置 `bin/*.exe` 的依赖管理方式，实现环境一键初始化。
